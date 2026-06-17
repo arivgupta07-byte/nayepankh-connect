@@ -1,31 +1,76 @@
 # NayePankh Connect
 
-A responsive NGO website built using React and Tailwind CSS to promote volunteer engagement, community outreach, and educational initiatives.
+A responsive NGO website built using React and Tailwind CSS to support volunteer engagement, community outreach, and educational initiatives.
 
-## Features
+## 🌐 Live Demo
 
-* Modern responsive design
-* Smooth navigation between sections
-* Hero section with impact statistics
-* About Us section
-* Programs showcase
+https://nayepankh-connect-lake.vercel.app/
+
+## 📂 GitHub Repository
+
+https://github.com/arivgupta07-byte/nayepankh-connect
+
+## 📖 Overview
+
+NayePankh Connect is a modern, responsive web platform inspired by the mission of NayePankh Foundation. The website is designed to help connect volunteers with community initiatives and showcase the organization's programs and impact.
+
+## ✨ Features
+
+* Responsive Design (Mobile, Tablet, Desktop)
+* Modern Hero Section
+* About Us Section
+* Programs Showcase
 * Volunteer Registration Form
-* Contact section
-* Professional footer
-* Mobile-friendly layout
+* Contact Information Section
+* Smooth Scrolling Navigation
+* Clean and User-Friendly Interface
+* Tailwind CSS Styling
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 * React.js
+* Vite
 * Tailwind CSS
 * JavaScript (ES6+)
-* Vite
 
-## Project Structure
+## 🚀 Getting Started
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/arivgupta07-byte/nayepankh-connect.git
+```
+
+### Navigate to the Project
+
+```bash
+cd nayepankh-connect
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Start Development Server
+
+```bash
+npm run dev
+```
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+## 📁 Project Structure
 
 ```text
 src/
 ├── assets/
+│   └── logo.png
 ├── components/
 │   ├── Navbar.jsx
 │   ├── Hero.jsx
@@ -39,42 +84,17 @@ src/
 └── index.css
 ```
 
-## Purpose
+## 🎯 Purpose
 
-NayePankh Connect was developed as a frontend project to demonstrate component-based development, responsive UI design, and modern web development practices using React and Tailwind CSS.
+This project was developed as part of a Front End Development internship assignment. It demonstrates component-based architecture, responsive design principles, and modern frontend development practices using React and Tailwind CSS.
 
-## Learning Outcomes
+## 👨‍💻 Author
 
-Through this project, I strengthened my understanding of:
+**Ariv Gupta**
 
-* React Components
-* Props and JSX
-* Responsive Web Design
-* Tailwind CSS Utility Classes
-* Form Design and Layout
-* Project Structuring in React
-* Git and GitHub Workflow
+B.Tech – Computer Science with Artificial Intelligence
+Newton School of Technology
 
-## Installation
+## 📜 License
 
-```bash
-git clone <repository-url>
-cd nayepankh-connect
-npm install
-npm run dev
-```
-
-## Future Improvements
-
-* Volunteer data storage
-* Backend integration
-* Authentication system
-* Admin dashboard
-* Dark mode
-* Enhanced accessibility
-
-## Author
-
-Ariv Gupta
-
-B.Tech Computer Science (Artificial Intelligence)
+This project is created for educational and internship evaluation purposes.
